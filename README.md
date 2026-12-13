@@ -14,4 +14,4 @@ Standalone offline verification of signed CRATON Boundary Receipts.
 
 ---
 
-[CRATON Labs — cratonlayer.com](https://cratonlayer.com)
+[Craton Labs — cratonlayer.com](https://cratonlayer.com)
